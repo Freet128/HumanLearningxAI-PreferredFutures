@@ -168,7 +168,7 @@ section.alt { background: var(--paper-2); }
 /* ---------- Persona ---------- */
 .persona { display: grid; grid-template-columns: 300px 1fr; gap: 28px; align-items: start; }
 @media (max-width: 860px) { .persona { grid-template-columns: 1fr; } }
-.persona-id { position: sticky; top: 84px; text-align: center; }
+.persona-id { text-align: center; }
 .avatar {
   width: 160px; height: 160px; border-radius: 50%; margin: 0 auto 16px; overflow: hidden;
   background: linear-gradient(135deg, var(--navy), var(--navy-2)); color: #fff;
@@ -382,3 +382,6 @@ footer a { color: var(--ink-2); }
   html { scroll-behavior: auto; }
   .fade-in { animation: none; }
 }
+
+/* Persona portrait */
+.portrait { display: block; width: 100%; height: auto; border-radius: 8px; margin: 0 0 16px; box-shadow: var(--shadow); }
