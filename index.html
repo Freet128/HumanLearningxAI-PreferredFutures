@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Preferred Learning Future for In-House Counsel</title>
+  <meta name="description" content="A preferred learning future, 2026–2031, for in-house corporate counsel at a small commercial real estate company: persona, AI opportunities and risks, and testable assumptions.">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f3557'/><text x='32' y='44' font-family='Georgia' font-size='34' text-anchor='middle' fill='%23e7bf7e'>§</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Counsel <span>×</span> AI · 2031</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="#persona">Persona</a>
+      <a href="#learning">Learning</a>
+      <a href="#context">Context</a>
+      <a href="#capabilities">AI Capabilities</a>
+      <a href="#future">Preferred Future</a>
+      <a href="#stakes">Stakes</a>
+      <a href="#risks">Risks</a>
+      <a href="#assumptions">Assumptions</a>
+      <a href="sources.html">Sources</a>
+      <a href="discuss.html" class="cta">Discuss</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== HERO / WELCOME ===================== -->
+<section class="hero" id="welcome">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">A preferred learning future · 2026 → 2031</span>
+      <h1>The lawyer who learns AI the way they learn case law</h1>
+      <p class="lede">In-house counsel at small commercial real estate companies have to protect the business, keep up with the law, and move at the speed the business wants. AI makes all three harder and easier at once. This site imagines a future, three to five years out, where AI makes the counsel better rather than replacing them.</p>
+      <div class="hero-meta">
+        <span class="pill">Learner: in-house corporate counsel</span>
+        <span class="pill">Industry: commercial real estate</span>
+        <span class="pill">Company: &lt;100 employees</span>
+        <span class="pill">Horizon: 3–5 years</span>
+      </div>
+    </div>
+    <div>
+      <!-- Replace the placeholder below with your video embed, e.g.:
+           <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Welcome video" allowfullscreen></iframe>
+           or <video src="media/welcome.mp4" controls poster="media/poster.jpg"></video> -->
+      <div class="video-frame" id="welcome-video">
+        <div>
+          <div class="play" aria-hidden="true"></div>
+          <strong>Welcome video · 2 min</strong><br>
+          <span class="small" style="opacity:.8">Narrated tour of the main conclusions and the sections of this site</span>
+        </div>
+      </div>
+      <p class="video-caption">Start here: the video introduces Curtis, the future I'm arguing for, and how to give feedback.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SITE GUIDE ===================== -->
+<section class="alt" style="padding:56px 0">
+  <div class="wrap">
+    <span class="eyebrow">How to read this site</span>
+    <div class="guide">
+      <a href="#persona"><span class="n">01</span><strong>Meet Curtis</strong><span class="d">Who the learner is and what they need</span></a>
+      <a href="#learning"><span class="n">02</span><strong>Learning, then &amp; now</strong><span class="d">How Curtis learned before AI, and how AI could change that</span></a>
+      <a href="#context"><span class="n">03</span><strong>Why now</strong><span class="d">What has changed and what Curtis must learn urgently</span></a>
+      <a href="#capabilities"><span class="n">04</span><strong>Beyond the chatbot</strong><span class="d">Reasoning, vision, quantitative and action models</span></a>
+      <a href="#future"><span class="n">05</span><strong>The preferred future</strong><span class="d">A day in the life, from 2026 to 2031</span></a>
+      <a href="#stakes"><span class="n">06</span><strong>The fork in the road</strong><span class="d">What learning unlocks, and what not learning costs</span></a>
+      <a href="#risks"><span class="n">07</span><strong>Risks &amp; trade-offs</strong><span class="d">What could go wrong</span></a>
+      <a href="#assumptions"><span class="n">08</span><strong>Testable assumptions</strong><span class="d">How we'll know if this vision is wrong</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PERSONA ===================== -->
+<section id="persona">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">01 · The learner</span>
+      <h2>Meet Curtis Counsel</h2>
+      <p>Curtis is an exemplar persona: a composite of in-house lawyers who are the entire legal function of a growing commercial real estate business.</p>
+    </div>
+
+    <div class="persona reveal">
+      <aside class="card persona-id">
+        <div class="avatar" aria-hidden="true">CC</div>
+        <h3>Curtis Counsel</h3>
+        <div class="role">Corporate Counsel · Commercial Real Estate</div>
+        <p class="quote">“I'd rather be right than fast, but the business won't wait for me to be both.”</p>
+        <ul class="facts">
+          <li><span>Persona type</span><span>Exemplar of subject</span></li>
+          <li><span>Company size</span><span>&lt;100 employees</span></li>
+          <li><span>Experience</span><span>5+ years in practice</span></li>
+          <li><span>Legal team</span><span>Curtis (and maybe one junior)</span></li>
+          <li><span>Budget view</span><span>Cost center</span></li>
+          <li><span>Values</span><span>Accuracy · caution over speed</span></li>
+        </ul>
+      </aside>
+
+      <div class="persona-body">
+        <div class="card wide">
+          <h4>Chief needs &amp; priorities</h4>
+          <ol class="needs">
+            <li><strong>Move at business speed.</strong> The business needs fast execution, but legal work takes time and careful examination.</li>
+            <li><strong>Stay current.</strong> Keep up with case law and rulings in their area of law.</li>
+            <li><strong>Protect the business.</strong> Guard against lawsuits and against counterparties who fail to perform on contracts.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h4>Goals &amp; motivations</h4>
+          <ul>
+            <li><strong>Primary:</strong> protect business interests through contract terms.</li>
+            <li><strong>Secondary:</strong> make management aware of legal risks in contracts that can't be changed.</li>
+            <li><strong>Success looks like:</strong> signed contracts with added protections where needed, such as early termination for nonperformance.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Constraints</h4>
+          <ul>
+            <li>Legal is seen as a cost center. New spending must be justified by cost reduction or by preventing future costs.</li>
+            <li>Limited budget and limited time.</li>
+            <li>Some outcomes are outside legal's control.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Frustrations &amp; barriers</h4>
+          <ul>
+            <li>Protecting the business can slow down innovation and deals.</li>
+            <li>Service-level criteria are hard to define.</li>
+            <li>Opposing counsel pushes back on protective terms.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Unmet needs</h4>
+          <ul>
+            <li>The business context behind each agreement.</li>
+            <li>A real meeting of the minds with the business on contract objectives and performance criteria.</li>
+          </ul>
+        </div>
+        <div class="card wide">
+          <h4>Behaviors &amp; decision style</h4>
+          <p>Curtis starts every contract by interviewing the requester to understand its objectives and the protections needed. Decisions draw on past experience and past pain points at the company. Curtis is fact-based and seeks outside opinions when a matter goes beyond their experience or the resources on hand.</p>
+          <span class="tag navy">Interview-first</span><span class="tag navy">Experience-driven</span><span class="tag navy">Fact-based</span><span class="tag navy">Escalates to outside counsel</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LEARNING THEN & NOW ===================== -->
+<section id="learning" class="alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">02 · Learning, then &amp; now</span>
+      <h2>How Curtis learns, before and with AI</h2>
+      <p>Each way Curtis learned before AI has an AI-enabled counterpart. The learning principle that makes each one work stays the same.</p>
+    </div>
+
+    <div class="reveal">
+      <div class="learn-row">
+        <div class="card"><span class="tag">Pre-AI</span><h4>Continuing Legal Education (CLE)</h4><p>Keeps Curtis current on case law and new legal threats.</p></div>
+        <div class="arrow" aria-hidden="true">→</div>
+        <div class="card"><span class="tag green">With AI</span><h4>AI as a tutor for neighboring areas of law</h4><p>Gives context on related areas of law, and helps Curtis judge when a matter needs to go to an outside firm.</p><span class="tag navy">Relevance</span><span class="tag navy">Prior knowledge</span></div>
+      </div>
+      <div class="learn-row">
+        <div class="card"><span class="tag">Pre-AI</span><h4>Webinars from other law firms</h4><p>Builds awareness of areas outside Curtis's specialty.</p></div>
+        <div class="arrow" aria-hidden="true">→</div>
+        <div class="card"><span class="tag green">With AI</span><h4>AI as teacher &amp; agent for current developments</h4><p>Watches for new rulings and legal threats, then turns them into practice scenarios using Curtis's own contracts.</p><span class="tag navy">Relevant to current role</span><span class="tag navy">Mastery through application</span></div>
+      </div>
+      <div class="learn-row">
+        <div class="card"><span class="tag">Pre-AI</span><h4>Prior executed contracts</h4><p>Institutional memory: consistent core protections, built up deal by deal.</p></div>
+        <div class="arrow" aria-hidden="true">→</div>
+        <div class="card"><span class="tag green">With AI</span><h4>AI that finds patterns across executed contracts</h4><p>Shows what past agreements have in common, so new or changed provisions stay consistent with the company's protections.</p><span class="tag navy">High task value</span><span class="tag navy">Supportive environment</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTEXT & URGENCY ===================== -->
+<section id="context">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">03 · Why now</span>
+      <h2>The changing context of Curtis's learning</h2>
+    </div>
+
+    <div class="callout reveal">
+      <p>Lawyers can only move as fast as the law changes, and in some areas litigation is what changes it. AI pulls in two directions. It can create legal disasters: in <em>Fortis Advisors, LLC v. Krafton, Inc.</em>, a CEO's AI prompts were used against him. It also brings the speed the rest of the business now expects, because AI is accelerating the work of everyone who isn't a lawyer.</p>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-bottom:40px">
+      <div class="card">
+        <span class="eyebrow">What Curtis urgently needs to learn</span>
+        <ul>
+          <li><strong>How to use AI</strong> in legal work, competently and defensibly.</li>
+          <li><strong>How to track the “jagged frontier”:</strong> how AI's strengths and weaknesses in legal work keep shifting. Curtis needs to treat this like case law, as something to stay current on.</li>
+          <li><strong>How to teach the organization</strong> the legal pitfalls of AI without slowing progress, for example that prompts can be discovered in litigation.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="eyebrow">Why it can't wait</span>
+        <p>The business is already using AI. Every AI-drafted email, prompt and vendor agreement creates legal exposure today, whether or not legal is involved. The longer Curtis waits, the more AI use builds up that legal has never reviewed.</p>
+      </div>
+    </div>
+
+    <h3 class="reveal">Forces outside Curtis's control that make this urgent</h3>
+    <div class="grid-2 reveal" style="margin-top:18px">
+      <div class="card force">
+        <div class="ico">1</div>
+        <div>
+          <h4>AI misquotes case law</h4>
+          <p>AI tools have produced fabricated or misquoted citations, and courts have sanctioned lawyers who filed them. Knowing where AI fails is now part of professional competence.</p>
+          <div class="src">Source: <a href="sources.html#caseread">CaseRead</a> · <a href="sources.html#aba512">ABA Formal Opinion 512</a></div>
+        </div>
+      </div>
+      <div class="card force">
+        <div class="ico">2</div>
+        <div>
+          <h4>AI makes lawyers work more, not less</h4>
+          <p>Time saved gets filled with more responsibilities and faster expectations. Curtis needs to learn to set goals for AI use, not just how to use it.</p>
+          <div class="src">Source: <a href="sources.html#tr-work-more">Thomson Reuters Institute</a></div>
+        </div>
+      </div>
+      <div class="card force">
+        <div class="ico">3</div>
+        <div>
+          <h4>The junior-lawyer pipeline is at risk</h4>
+          <p>If AI does entry-level work, how do junior lawyers gain the experience to replace retiring senior lawyers? Training juniors well is now a strategic issue.</p>
+          <div class="src">Source: <a href="sources.html#tr-juniors">Thomson Reuters Institute</a></div>
+        </div>
+      </div>
+      <div class="card force">
+        <div class="ico">4</div>
+        <div>
+          <h4>Technology competence is an ethics duty</h4>
+          <p>ABA Model Rule 1.1, Comment 8, makes understanding the benefits and risks of relevant technology part of a lawyer's duty of competence. Opinion 512 applies that duty to generative AI.</p>
+          <div class="src">Source: <a href="sources.html#rule11">ABA Model Rule 1.1</a> · <a href="sources.html#aba512">Opinion 512</a></div>
+        </div>
+      </div>
+      <div class="card force">
+        <div class="ico">5</div>
+        <div>
+          <h4>AI is reshaping the legal market</h4>
+          <p>Regulatory sandboxes, such as Utah's and Arizona's alternative business structures, let people other than traditional law firms deliver legal services. That opens the door to cheap AI-delivered legal help, which changes what in-house counsel is compared against.</p>
+          <div class="src">Source: <a href="sources.html#utah">Utah Office of Legal Services Innovation</a> · <a href="sources.html#arizona">Arizona ABS</a></div>
+        </div>
+      </div>
+      <div class="card force">
+        <div class="ico">6</div>
+        <div>
+          <h4>Commercial real estate is moving faster</h4>
+          <p>Real estate technology tools for lease abstraction, deal analysis and building operations mean the business expects contracts in days, not weeks. Legal risks being the bottleneck the business works around.</p>
+          <div class="src">Industry context</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AI CAPABILITIES ===================== -->
+<section id="capabilities" class="alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">04 · Beyond the chatbot</span>
+      <h2>The AI capabilities that will shape Curtis's work</h2>
+      <p>Large language models are only the start. Curtis's future depends on a wider set of AI capabilities, and the most important one for a solo in-house lawyer is the <strong>reasoning model</strong>.</p>
+    </div>
+
+    <div class="featured reveal">
+      <div>
+        <span class="eyebrow">Featured · Large Reasoning Models (LRM)</span>
+        <h3>A holistic view of the whole deal</h3>
+        <p>Reasoning models work step by step through many documents at once instead of answering one prompt at a time. For a lawyer who is the whole legal department, that means seeing <strong>the entire deal</strong>, not one contract at a time.</p>
+        <ul>
+          <li><strong>Find conflicts across documents</strong> among the lease, loan, guaranty, SNDA/estoppel and vendor contracts.</li>
+          <li><strong>Trace ripple effects:</strong> how changing one clause affects obligations elsewhere.</li>
+          <li><strong>Connect terms to business objectives,</strong> closing the “meeting of minds” gap with the business.</li>
+          <li><strong>Show the reasoning,</strong> so Curtis learns to <em>audit the logic</em>, not just accept the answer.</li>
+        </ul>
+        <p style="margin-bottom:0"><strong>What Curtis must learn:</strong> to treat a reasoning trace like a junior associate's memo. Check every step, and verify every citation against the primary source.</p>
+      </div>
+      <div class="holistic" aria-label="Diagram: deal documents flow into a reasoning model, which produces a holistic view">
+        <svg viewBox="0 0 440 360" role="img">
+          <title>Reasoning model gives a holistic view across deal documents</title>
+          <g font-family="system-ui, Segoe UI, sans-serif" font-size="12" fill="#eef2f8">
+            <g fill="none" stroke="#e7bf7e" stroke-width="1.4" opacity=".7">
+              <path d="M128 40 C 170 40, 170 180, 200 180"/>
+              <path d="M128 95 C 170 95, 170 180, 200 180"/>
+              <path d="M128 150 C 170 150, 170 180, 200 180"/>
+              <path d="M128 205 C 170 205, 170 180, 200 180"/>
+              <path d="M128 260 C 170 260, 170 180, 200 180"/>
+              <path d="M128 315 C 170 315, 170 180, 200 180"/>
+              <path d="M290 180 L 318 180" marker-end="url(#ah)"/>
+            </g>
+            <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#e7bf7e"/></marker></defs>
+            <g>
+              <rect x="8" y="24" width="120" height="32" rx="6" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.35)"/><text x="68" y="44" text-anchor="middle">Lease</text>
+              <rect x="8" y="79" width="120" height="32" rx="6" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.35)"/><text x="68" y="99" text-anchor="middle">Loan &amp; guaranty</text>
+              <rect x="8" y="134" width="120" height="32" rx="6" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.35)"/><text x="68" y="154" text-anchor="middle">SNDA / estoppel</text>
+              <rect x="8" y="189" width="120" height="32" rx="6" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.35)"/><text x="68" y="209" text-anchor="middle">Vendor contracts</text>
+              <rect x="8" y="244" width="120" height="32" rx="6" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.35)"/><text x="68" y="264" text-anchor="middle">Past executed deals</text>
+              <rect x="8" y="299" width="120" height="32" rx="6" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.35)"/><text x="68" y="319" text-anchor="middle">Case law &amp; rules</text>
+            </g>
+            <circle cx="245" cy="180" r="45" fill="#a8742a" stroke="#e7bf7e" stroke-width="2"/>
+            <text x="245" y="176" text-anchor="middle" font-weight="700" fill="#fff">Reasoning</text>
+            <text x="245" y="192" text-anchor="middle" font-weight="700" fill="#fff">model</text>
+            <rect x="322" y="108" width="112" height="144" rx="8" fill="rgba(255,255,255,.12)" stroke="#e7bf7e"/>
+            <text x="378" y="130" text-anchor="middle" font-weight="700" fill="#fff">Holistic view</text>
+            <text x="332" y="154">• Conflicts</text>
+            <text x="332" y="174">• Ripple effects</text>
+            <text x="332" y="194">• Risk vs. goals</text>
+            <text x="332" y="214">• Reasoning trace</text>
+            <text x="332" y="238" fill="#e7bf7e">Curtis audits it</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <p class="reveal muted">Explore the other capabilities. Each one brings opportunities, risks, and something new Curtis has to learn.</p>
+    <div class="cap-picker reveal" role="tablist" aria-label="AI capabilities" id="cap-picker"></div>
+    <div class="cap-detail reveal" id="cap-detail" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ===================== PREFERRED FUTURE ===================== -->
+<section id="future">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">05 · The preferred future</span>
+      <h2>Curtis in 2026, 2029 and 2031</h2>
+      <p>Drag the timeline to see how Curtis's learning, and their role, change if the preferred future happens.</p>
+    </div>
+
+    <div class="reveal">
+      <div class="timeline-ctrl">
+        <span class="year-badge" id="year-badge">2026</span>
+        <input type="range" id="year" min="0" max="2" step="1" value="0" aria-label="Year">
+      </div>
+      <div class="ticks"><span>2026 · Today</span><span>2029 · Year 3</span><span>2031 · Year 5</span></div>
+      <div id="future-panel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STAKES ===================== -->
+<section id="stakes" class="alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">06 · The fork in the road</span>
+      <h2>What learning unlocks, and what not learning costs</h2>
+      <p>These stakes last well beyond the five-year window. Switch between the two paths.</p>
+    </div>
+
+    <div class="reveal">
+      <div class="seg" role="tablist" aria-label="Choose a path">
+        <button role="tab" aria-selected="true" data-path="learn">Curtis learns &amp; adapts</button>
+        <button role="tab" aria-selected="false" data-path="stall">Curtis doesn't</button>
+        <button role="tab" aria-selected="false" data-path="half">Learns the tools, not the frontier</button>
+      </div>
+      <div id="stakes-panel" aria-live="polite"></div>
+    </div>
+
+    <div class="card reveal" style="margin-top:28px">
+      <span class="eyebrow">The lasting dilemma beyond 2031</span>
+      <h3>Who becomes the next Curtis?</h3>
+      <p style="margin-bottom:0">How do you justify hiring entry-level staff when AI can do the work faster? Junior lawyers still need that experience so they can eventually replace retiring senior lawyers. If Curtis gets this wrong, the company and the profession end up with a gap in experienced lawyers years from now.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RISKS ===================== -->
+<section id="risks">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">07 · Risks &amp; trade-offs</span>
+      <h2>What could go wrong on the way</h2>
+      <p>The preferred future is not guaranteed. These are the risks Curtis has to manage while learning.</p>
+    </div>
+
+    <div class="risk-list reveal">
+      <div class="card risk-item"><span class="sev high">High</span><div><h4>Hallucinated or misapplied law</h4><p class="muted">Fabricated citations or out-of-date rulings make it into advice or filings.</p></div></div>
+      <div class="card risk-item"><span class="sev high">High</span><div><h4>Discoverable prompts</h4><p class="muted">Employees' AI prompts and outputs are produced in litigation and used against the company, as in <em>Krafton</em>.</p></div></div>
+      <div class="card risk-item"><span class="sev high">High</span><div><h4>Confidentiality leakage</h4><p class="muted">Deal terms or privileged material are entered into AI tools whose data terms Curtis hasn't checked.</p></div></div>
+      <div class="card risk-item"><span class="sev med">Medium</span><div><h4>Automation bias</h4><p class="muted">Over-trusting fluent output, and skipping verification under time pressure.</p></div></div>
+      <div class="card risk-item"><span class="sev med">Medium</span><div><h4>Agent errors</h4><p class="muted">An AI agent sends the wrong notice, or misses a renewal deadline. Who is liable?</p></div></div>
+      <div class="card risk-item"><span class="sev med">Medium</span><div><h4>Speed creep</h4><p class="muted">AI raises expectations faster than it lowers workload, so Curtis does more work, not better work.</p></div></div>
+      <div class="card risk-item"><span class="sev med">Medium</span><div><h4>Deskilling</h4><p class="muted">Junior lawyers, and Curtis, lose the judgment that comes from doing the work by hand.</p></div></div>
+      <div class="card risk-item"><span class="sev med">Medium</span><div><h4>Budget justification</h4><p class="muted">AI tools cost money in a cost center. The return has to be shown in avoided outside-counsel spend and losses prevented.</p></div></div>
+    </div>
+
+    <div class="tradeoffs reveal">
+      <h3>Key trade-offs</h3>
+      <div class="tradeoff"><div><strong>Speed</strong><p>Close deals at business pace</p></div><span class="vs">vs.</span><div class="r"><strong>Caution</strong><p>Verify every AI-assisted conclusion</p></div></div>
+      <div class="tradeoff"><div><strong>Hire juniors</strong><p>Protect the talent pipeline</p></div><span class="vs">vs.</span><div class="r"><strong>Rely on AI</strong><p>Lower near-term cost</p></div></div>
+      <div class="tradeoff"><div><strong>Build in-house</strong><p>Analyze our own contracts and keep our institutional memory</p></div><span class="vs">vs.</span><div class="r"><strong>Buy third-party</strong><p>Faster, but sends data outside the company</p></div></div>
+      <div class="tradeoff"><div><strong>Enable the business</strong><p>Let teams use AI freely</p></div><span class="vs">vs.</span><div class="r"><strong>Protect the business</strong><p>Rules on what can be prompted, and where</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ASSUMPTIONS ===================== -->
+<section id="assumptions" class="alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">08 · Testable assumptions</span>
+      <h2>How we'll know if this vision is wrong</h2>
+      <p>Four assumptions underpin this future. Each has a precise test at <strong>3 years (2029)</strong> and <strong>5 years (2031)</strong>, and a result that would prove it false. The baseline is 2026.</p>
+    </div>
+
+    <details class="card assumption reveal" open>
+      <summary><span class="num">1</span><h3>The law will extend privilege or work-product protection to counsel-directed AI prompts</h3><span class="chev" aria-hidden="true">⌄</span></summary>
+      <div class="body">
+        <p>Within five years, courts and legislatures will protect prompts and outputs created by or for counsel in legal AI tools from discovery, as they protect a lawyer's notes and memos today.</p>
+        <div class="tests">
+          <div class="test"><div class="when">3-year test · 2029</div><p>At least <strong>one state high court or federal circuit court</strong> holds that AI prompts and outputs prepared by or at the direction of counsel are protected work product or privileged.</p></div>
+          <div class="test"><div class="when">5-year test · 2031</div><p>At least <strong>10 states</strong> extend this protection by statute, court rule, or an amendment to their rules of evidence.</p></div>
+        </div>
+        <p class="small muted"><strong>How to measure:</strong> track appellate decisions in Westlaw or Lexis, plus state legislative and court-rule changes, each year from 2026.</p>
+        <div class="falsify"><strong>Falsified if:</strong> by 2029 there is no appellate holding in favor, or courts routinely order production of counsel's AI prompts and outputs.</div>
+      </div>
+    </details>
+
+    <details class="card assumption reveal">
+      <summary><span class="num">2</span><h3>In-house AI use will reduce spending on outside counsel</h3><span class="chev" aria-hidden="true">⌄</span></summary>
+      <div class="body">
+        <p>As in-house counsel use AI to do more work themselves, and to hand outside firms well-framed scenarios, the share of the legal budget spent on outside counsel will fall.</p>
+        <div class="tests">
+          <div class="test"><div class="when">3-year test · 2029</div><p>Outside-counsel spend as a share of total legal budget is <strong>down at least 10%</strong> from the 2026 baseline.</p></div>
+          <div class="test"><div class="when">5-year test · 2031</div><p>Outside-counsel spend as a share of total legal budget is <strong>down at least 20%</strong> from the 2026 baseline.</p></div>
+        </div>
+        <p class="small muted"><strong>How to measure:</strong> the ACC Chief Legal Officers Survey and legal spend benchmarks. Data on companies under 100 employees is sparse, so supplement it with a survey of small and mid-size commercial real estate firms.</p>
+        <div class="falsify"><strong>Falsified if:</strong> the outside-counsel share stays flat or rises even as in-house AI adoption rises.</div>
+      </div>
+    </details>
+
+    <details class="card assumption reveal">
+      <summary><span class="num">3</span><h3>Legal departments will use machine learning on their own contracts to draft consistently</h3><span class="chev" aria-hidden="true">⌄</span></summary>
+      <div class="body">
+        <p>Small legal departments will use machine learning, built in-house or bought from a third party, to analyze past contracts and how they were changed, so new drafts stay consistent with the company's protections.</p>
+        <div class="tests">
+          <div class="test"><div class="when">3-year test · 2029</div><p>At least <strong>40%</strong> of small in-house legal departments use contract analytics or contract-lifecycle-management AI.</p></div>
+          <div class="test"><div class="when">5-year test · 2031</div><p>At least <strong>65%</strong> do, and vendor revenue in this segment keeps growing year over year.</p></div>
+        </div>
+        <p class="small muted"><strong>How to measure:</strong> ACC and Thomson Reuters surveys of in-house legal technology, broken out by type of AI use, plus vendor sales growth.</p>
+        <div class="falsify"><strong>Falsified if:</strong> adoption is below 25% in 2029, or flat between 2029 and 2031.</div>
+      </div>
+    </details>
+
+    <details class="card assumption reveal">
+      <summary><span class="num">4</span><h3>AI-only legal services will be sold as a low-cost tier, with AI + human lawyer as the upsell</h3><span class="chev" aria-hidden="true">⌄</span></summary>
+      <div class="body">
+        <p>This is a <strong>market offering</strong>, but it can only exist if the <strong>law changes first</strong>. So it has a two-part test: the legal change is the precondition, and the market offering is the outcome.</p>
+        <div class="parts">
+          <div class="part">
+            <span class="tag">Part A · Legal precondition</span>
+            <div class="test"><div class="when">2029</div><p>At least <strong>5 more states</strong>, beyond Utah and Arizona, allow AI-delivered legal services through a regulatory sandbox, alternative business structures, or changes to unauthorized-practice rules.</p></div>
+            <div class="test"><div class="when">2031</div><p>At least <strong>10 states</strong> do, or the ABA amends its Model Rules to allow it.</p></div>
+          </div>
+          <div class="part">
+            <span class="tag green">Part B · Market offering</span>
+            <div class="test"><div class="when">2029</div><p>At least <strong>3 national legal service providers</strong> publicly advertise an AI-only tier with an AI + human lawyer upgrade.</p></div>
+            <div class="test"><div class="when">2031</div><p><strong>A majority of the top 10</strong> online legal service providers offer this tiered model.</p></div>
+          </div>
+        </div>
+        <div class="logic">
+          <div><strong>A ✓ B ✓</strong><br>Assumption holds</div>
+          <div><strong>A ✗</strong><br>Falsified: the offering can't legally exist</div>
+          <div><strong>A ✓ B ✗</strong><br>Falsified: the law allowed it but the market didn't follow</div>
+        </div>
+        <p class="small muted" style="margin-top:14px"><strong>How to measure:</strong> state supreme court and bar rule changes, sandbox participant lists, and provider websites and pricing pages, audited each year.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ===================== FEEDBACK CTA ===================== -->
+<section style="border-bottom:0">
+  <div class="wrap" style="text-align:center">
+    <span class="eyebrow">Your turn</span>
+    <h2>Does this future ring true?</h2>
+    <p class="muted" style="max-width:40em;margin:0 auto 24px">If you're in-house counsel, a lawyer, or a classmate, tell me what I got right, what I missed, and which assumption you'd bet against.</p>
+    <div class="btn-row" style="justify-content:center">
+      <a class="btn" href="discuss.html">Join the discussion</a>
+      <a class="btn ghost" href="sources.html">See the sources</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>A preferred learning future · DBA 8122 Human Learning × AI · Babson College · Fall 2026</span>
+    <span><a href="sources.html">Sources</a> · <a href="discuss.html">Discussion</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

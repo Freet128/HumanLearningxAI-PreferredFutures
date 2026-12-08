@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discussion · A Preferred Learning Future for In-House Counsel</title>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f3557'/><text x='32' y='44' font-family='Georgia' font-size='34' text-anchor='middle' fill='%23e7bf7e'>§</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Counsel <span>×</span> AI · 2031</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="index.html#persona">Persona</a>
+      <a href="index.html#context">Context</a>
+      <a href="index.html#capabilities">AI Capabilities</a>
+      <a href="index.html#future">Preferred Future</a>
+      <a href="index.html#assumptions">Assumptions</a>
+      <a href="sources.html">Sources</a>
+      <a href="discuss.html" class="cta">Discuss</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-head">
+    <div class="wrap">
+      <span class="eyebrow">Discussion board</span>
+      <h1>What do you think?</h1>
+      <p>Does Curtis's preferred future ring true? Which assumption would you bet against? What's missing? Leave your name and a comment.</p>
+    </div>
+  </div>
+
+  <section style="border-bottom:0;padding-top:48px">
+    <div class="wrap board-layout">
+      <div class="card">
+        <h3>Add a post</h3>
+        <form class="board-form" id="post-form" novalidate>
+          <div>
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" maxlength="80" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option>General</option>
+              <option>Persona</option>
+              <option>Learning &amp; AI capabilities</option>
+              <option>Preferred future</option>
+              <option>Stakes &amp; risks</option>
+              <option>Assumptions</option>
+            </select>
+          </div>
+          <div>
+            <label for="comment">Comment</label>
+            <textarea id="comment" name="comment" maxlength="4000" required></textarea>
+          </div>
+          <p class="small" id="form-error" role="alert" style="color:var(--red);margin:0" hidden></p>
+          <div class="btn-row"><button class="btn" type="submit">Post comment</button></div>
+          <p class="notice" id="storage-notice">Preview mode: posts are saved only in this browser for now. A shared backend is coming, so everyone will see each other's posts.</p>
+        </form>
+      </div>
+
+      <div>
+        <div class="filter-row">
+          <h3 style="margin:0"><span id="post-count">0</span> posts</h3>
+          <select id="filter" aria-label="Filter by topic" style="width:auto;font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--rule);background:var(--card);color:var(--ink)">
+            <option value="">All topics</option>
+            <option>General</option>
+            <option>Persona</option>
+            <option>Learning &amp; AI capabilities</option>
+            <option>Preferred future</option>
+            <option>Stakes &amp; risks</option>
+            <option>Assumptions</option>
+          </select>
+        </div>
+        <div class="posts" id="posts" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>A preferred learning future · DBA 8122 Human Learning × AI · Babson College · Fall 2026</span>
+    <span><a href="index.html">Home</a> · <a href="sources.html">Sources</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/board.js"></script>
+</body>
+</html>
