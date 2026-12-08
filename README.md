@@ -31,5 +31,4 @@ no build command, output directory `.` (root). Every push to `main` redeploys.
 ## To do
 
 - Add the welcome video embed (placeholder in `index.html`, `#welcome-video`).
-- Add the AI-generated persona photo (`.avatar` in `index.html`).
 - Connect the discussion board to a shared backend (replace `BoardStore.list` / `BoardStore.add`).
