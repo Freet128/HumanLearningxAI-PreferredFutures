@@ -66,7 +66,7 @@ Why now: the business is already using AI. Every AI-drafted email, prompt and ve
 3. The junior-lawyer pipeline is at risk when AI does entry-level work (Thomson Reuters Institute).
 4. Technology competence is an ethics duty: ABA Model Rule 1.1, Comment 8, and ABA Formal Opinion 512 on generative AI.
 5. AI is reshaping the legal market: Utah's regulatory sandbox and Arizona's alternative business structures allow non-traditional, including AI-delivered, legal services.
-6. Commercial real estate is moving faster: real estate technology for lease abstraction, deal analysis and building operations means contracts are expected in days, not weeks.
+6. Commercial real estate is moving faster: AI vendors now sell commercial real estate firms tools that abstract leases at scale, screen deals "in minutes instead of days," and automate CAM reconciliation and building operations; as the business adopts them, it will expect legal review to keep pace (Unframe, "Applied AI for Real Estate," vendor page: https://www.unframe.ai/industries/real-estate).
 
 ## 8. AI beyond LLMs
 [Section](https://wc-hlxai-preferredfutures.vercel.app/#req-beyond)
@@ -137,6 +137,7 @@ Failing to learn: he could be replaced if AI-assisted lawyers clearly beat human
 - Thomson Reuters Institute: "AI makes lawyers work more, not less"; "Train junior lawyers."
 - CaseRead: "AI misquoted case law."
 - Utah Office of Legal Services Innovation; Arizona Alternative Business Structures.
+- Unframe, "Applied AI for Real Estate" (vendor page).
 Full list with links: https://wc-hlxai-preferredfutures.vercel.app/sources.html
 
 ## AI Disclosure
