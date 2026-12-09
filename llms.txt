@@ -70,7 +70,7 @@ Why now: the business is already using AI. Every AI-drafted email, prompt and ve
 
 ## 8. AI beyond LLMs
 [Section](https://wc-hlxai-preferredfutures.vercel.app/#req-beyond)
-Featured: Large Reasoning Models (LRM) give a lawyer in a three-person legal department a holistic view of the whole deal. They work step by step across the lease, loan and guaranty, SNDA/estoppel, vendor contracts, past deals, and case law to find cross-document conflicts, trace ripple effects of clause changes, connect terms to business objectives, and show a reasoning trace. What he must learn: audit the reasoning trace like a junior associate's memo and verify every citation against the primary source.
+Featured: Large Reasoning Models (LRM) give a lawyer in a three-person legal department a holistic view of the whole deal. They work step by step across the lease, loan and guaranty, SNDA/estoppel, vendor contracts, past deals, and case law to find cross-document conflicts, catch conflicts between a new tenant's requested exclusion clauses and exclusions already granted to other tenants, trace ripple effects of clause changes, connect terms to business objectives, and show a reasoning trace. What he must learn: audit the reasoning trace like a junior associate's memo and verify every citation against the primary source.
 Other capabilities (each with opportunities, risks, and what he must learn):
 - Machine learning (clause prediction): predicts which clause changes opposing parties will accept; risk of small, biased datasets.
 - Vision models (LVM): read scanned leases, site plans and inspection photos, and identify potential inconsistencies between space handoff photos and contract clauses on building conditions; risk of misreading old scans.
