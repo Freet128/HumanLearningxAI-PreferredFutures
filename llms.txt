@@ -15,7 +15,7 @@ Site pages:
 ## 2. Persona: the learner and his chief needs
 [Section](https://wc-hlxai-preferredfutures.vercel.app/#req-persona)
 
-Curtis Counsel is an exemplar persona: a licensed attorney with 5 years in practice, working as in-house Corporate Counsel for a commercial real estate company with fewer than 100 employees. He is the entire legal department, possibly with one junior lawyer. Legal is viewed as a cost center, so new spending must be justified by cost reduction or prevented costs. He values accuracy and caution over speed. His motto: "I'd rather be right than fast, but the business won't wait for me to be both."
+Curtis Counsel is an exemplar persona: a licensed attorney with 5 years in practice, working as in-house Corporate Counsel for a commercial real estate company with fewer than 100 employees. He is one of three lawyers in the legal department. Legal is viewed as a cost center, so new spending must be justified by cost reduction or prevented costs. He values accuracy and caution over speed. His motto: "I'd rather be right than fast, but the business won't wait for me to be both."
 
 Chief needs and priorities:
 1. Move at business speed. The business needs fast execution, but legal work takes time and careful examination.
@@ -70,7 +70,7 @@ Why now: the business is already using AI. Every AI-drafted email, prompt and ve
 
 ## 8. AI beyond LLMs
 [Section](https://wc-hlxai-preferredfutures.vercel.app/#req-beyond)
-Featured: Large Reasoning Models (LRM) give a lawyer who is the whole legal department a holistic view of the whole deal. They work step by step across the lease, loan and guaranty, SNDA/estoppel, vendor contracts, past deals, and case law to find cross-document conflicts, trace ripple effects of clause changes, connect terms to business objectives, and show a reasoning trace. What he must learn: audit the reasoning trace like a junior associate's memo and verify every citation against the primary source.
+Featured: Large Reasoning Models (LRM) give a lawyer in a three-person legal department a holistic view of the whole deal. They work step by step across the lease, loan and guaranty, SNDA/estoppel, vendor contracts, past deals, and case law to find cross-document conflicts, trace ripple effects of clause changes, connect terms to business objectives, and show a reasoning trace. What he must learn: audit the reasoning trace like a junior associate's memo and verify every citation against the primary source.
 Other capabilities (each with opportunities, risks, and what he must learn):
 - Machine learning (clause prediction): predicts which clause changes opposing parties will accept; risk of small, biased datasets.
 - Vision models (LVM): read scanned leases, site plans and inspection photos; risk of misreading old scans.
