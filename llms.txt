@@ -83,7 +83,7 @@ Other capabilities (each with opportunities, risks, and what he must learn):
 [Section](https://wc-hlxai-preferredfutures.vercel.app/#req-future)
 By 2031, Curtis learns AI the way he learns case law: continuously, critically, and on the record. He becomes a strategic advisor instead of a bottleneck, and he keeps a junior lawyer in the pipeline.
 - 2026 (today): ad hoc and anxious. He reviews every contract line by line; AI use is informal and unverified; employees use AI without telling legal.
-- 2029 (year 3): the frontier log. He keeps a quarterly log of where legal AI tools succeed and fail; uses an AI tutor before calling outside counsel; runs a structured apprenticeship (AI drafts, the junior critiques, Curtis reviews the critique); writes the company AI policy; reasoning models give a first-pass holistic review of each deal package.
+- 2029 (year 3): agentic AI briefs. He receives agentic AI briefs on where legal AI tools succeed and fail and reviews them each quarter; uses an AI tutor before calling outside counsel; runs a structured apprenticeship (AI drafts, the junior critiques, Curtis reviews the critique); writes the company AI policy; reasoning models give a first-pass holistic review of each deal package.
 - 2031 (year 5): legal as accelerator. An AI agent turns new rulings into practice scenarios from his own contracts; clause-prediction models suggest protective, acceptable terms; agents track obligations with human checkpoints; outside-counsel savings fund AI tools and a junior counsel position.
 Trade-offs: speed vs. caution; hiring juniors vs. relying on AI; building in-house vs. buying third-party tools; enabling the business vs. protecting it.
 
@@ -123,7 +123,7 @@ Failing to learn: he could be replaced if AI-assisted lawyers clearly beat human
 
 ## Connection to course research
 [Section](https://wc-hlxai-preferredfutures.vercel.app/#science). Five principles from How Learning Works (Lovett et al., 2023, 2nd ed.), applied to Curtis:
-- Prior knowledge (Ch. 2): his case-law expertise is the foundation; the bigger risk is inaccurate beliefs about AI, which the frontier log deliberately revises.
+- Prior knowledge (Ch. 2): his case-law expertise is the foundation; the bigger risk is inaccurate beliefs about AI, which agentic AI briefs help revise deliberately.
 - Motivation (Ch. 4): value, expectancy and a supportive environment, plus autonomy, competence, relatedness and andragogy. The cost-center environment is unsupportive, so learning must be framed as cost avoidance.
 - Mastery (Ch. 5): component skills (prompting, citation verification, auditing reasoning, data hygiene), integration in real deals, and knowing when to use AI, his own judgment, or outside counsel. Expert blind spot affects how he teaches juniors.
 - Practice and feedback (Ch. 6): goal-directed practice from his own contracts with timely feedback; AI feedback can be confidently wrong, so he needs feedback on the feedback.
