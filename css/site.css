@@ -506,3 +506,8 @@ footer a { color: var(--ink-2); }
 @media (prefers-color-scheme: dark) { .byline-bar { background: #0b0f18; color: var(--ink); } }
 
 .hero-byline { font-size: 1.05rem; color: var(--ink); margin: 0 0 1.5em; }
+
+/* AI disclosure */
+footer .ai-disclosure { display: block; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding-top: 20px; padding-bottom: 20px; margin-bottom: 24px; }
+footer .ai-disclosure p { margin: 0; color: var(--ink-2); font-size: .92rem; line-height: 1.6; max-width: 60em; }
+footer .ai-disclosure strong { color: var(--ink); }
