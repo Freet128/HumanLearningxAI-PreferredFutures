@@ -75,7 +75,7 @@ Other capabilities (each with opportunities, risks, and what he must learn):
 - Machine learning (clause prediction): predicts which clause changes opposing parties will accept; risk of small, biased datasets.
 - Vision models (LVM): read scanned leases, site plans and inspection photos, and identify potential inconsistencies between space handoff photos and contract clauses on building conditions; risk of misreading old scans, and of distraction from the core legal mission; learning opportunity: process improvement procedures.
 - Quantitative models (LQM): put a dollar value on exposure (CAM reconciliations, damages, early-termination value); risk of precise-looking numbers on weak assumptions; what he must learn includes expanding his working knowledge to better interface with line-of-business staff.
-- Action models and agents (LAM): route signatures, track obligations and renewals, send notices; risk of unreviewed actions and liability for agent errors.
+- Action models and agents (LAM): route signatures, track obligations and renewals, send notices; risk of unreviewed actions and liability for agent errors; what he must learn includes where humans can be removed from a process.
 - Multimodal AI: turn negotiation calls into a record of what was agreed; risk of recording-consent laws and discoverable transcripts.
 - Robotics and drones: building inspection, security and cleaning robots; new liability, privacy and indemnity terms in vendor contracts.
 
