@@ -31,7 +31,7 @@ His learning, today (2026) vs. in 5 years (2031):
 - How he learns: CLE, law-firm webinars, and his own past contracts -> continuous, AI-tutored practice, continuously updated, also using internal data like prior company contracts, with CLE as a check.
 - What he learns: case law in his area -> case law plus the AI "frontier" (where AI is reliable and where it fails), neighboring areas of law, and quantitative risk.
 - Who teaches him: CLE providers, outside counsel, experience -> AI tutors and agents that he verifies; he also teaches a junior lawyer and the business.
-- How he stays current: annual CLE hours and newsletters -> a quarterly frontier log, plus AI alerts on rulings that affect live contracts.
+- How he stays current: annual CLE hours and newsletters -> agentic AI briefs, plus AI alerts on rulings that affect live contracts.
 - His role: document reviewer and deal bottleneck -> strategic advisor; legal seen as enabling deals.
 
 ## 3. Primary learning options before AI
