@@ -28,7 +28,7 @@ Unmet needs: the business context behind each agreement; a real meeting of the m
 Behaviors: interviews the requester before drafting; decides from experience and past company pain points; fact-based; escalates to outside counsel when a matter exceeds his experience.
 
 His learning, today (2026) vs. in 5 years (2031):
-- How he learns: CLE, law-firm webinars, and his own past contracts -> continuous AI-tutored practice built from his own contracts, with CLE as a check.
+- How he learns: CLE, law-firm webinars, and his own past contracts -> continuous, AI-tutored practice, continuously updated, also using internal data like prior company contracts, with CLE as a check.
 - What he learns: case law in his area -> case law plus the AI "frontier" (where AI is reliable and where it fails), neighboring areas of law, and quantitative risk.
 - Who teaches him: CLE providers, outside counsel, experience -> AI tutors and agents that he verifies; he also teaches a junior lawyer and the business.
 - How he stays current: annual CLE hours and newsletters -> a quarterly frontier log, plus AI alerts on rulings that affect live contracts.
