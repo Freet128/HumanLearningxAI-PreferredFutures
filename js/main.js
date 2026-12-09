@@ -162,7 +162,7 @@
   // ---------- Stakes fork ----------
   const PATHS = {
     learn: {
-      good: true, title: 'Curtis learns & adapts', score: 85,
+      good: true, title: 'Curtis learns & adapts',
       items: [
         'An <strong>AI tutor</strong> gives a broader view of issues across neighboring areas of law.',
         'An <strong>AI tutor-agent</strong> builds scenarios Curtis can hand to outside counsel, saving time and fees.',
@@ -172,7 +172,7 @@
       other: { title: 'Long-term (beyond 2031)', items: ['A career as a strategic advisor, not a document reviewer.', 'A junior counsel trained and ready to succeed Curtis.', 'Legal seen as an accelerator, not a cost center.'] },
     },
     stall: {
-      good: false, title: 'Curtis doesn\'t adapt', score: 20,
+      good: false, title: 'Curtis doesn\'t adapt',
       items: [
         'Human-only legal work falls visibly behind AI-assisted work in speed and quality.',
         'The business works around legal, so more risk goes unreviewed.',
@@ -182,7 +182,7 @@
       other: { title: 'Long-term (beyond 2031)', items: ['A career that loses relevance.', 'No pipeline of junior lawyers.', 'The company is exposed to AI-era legal risks no one is watching.'] },
     },
     half: {
-      good: false, title: 'Learns the tools, not the frontier', score: 45,
+      good: false, title: 'Learns the tools, not the frontier',
       items: [
         'Curtis uses AI, but doesn\'t track how its capabilities change the way they track case law.',
         'Over-trust in outdated assumptions leads to <strong>bad legal outcomes</strong>, such as misapplied case law.',
@@ -201,14 +201,9 @@
     stakesPanel.innerHTML =
       '<div class="fork fade-in">' +
       '<div class="' + cls + '"><h3>' + esc(p.title) + ': 2026–2031</h3>' +
-      '<div class="meter-label"><span>Curtis\'s value to the business</span><span>' + p.score + '/100</span></div>' +
-      '<div class="meter"><i style="width:0%"></i></div>' + list(p.items) + '</div>' +
+      list(p.items) + '</div>' +
       '<div class="' + cls + '"><h3>' + esc(p.other.title) + '</h3>' + list(p.other.items) + '</div>' +
       '</div>';
-    requestAnimationFrame(() => requestAnimationFrame(() => {
-      const bar = stakesPanel.querySelector('.meter i');
-      if (bar) bar.style.width = p.score + '%';
-    }));
   }
   if (stakesPanel) {
     segBtns.forEach((b) => b.addEventListener('click', () => showPath(b.dataset.path)));

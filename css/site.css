@@ -276,10 +276,6 @@ section.alt { background: var(--paper-2); }
 .fork .card { border-top: 4px solid var(--green); }
 .fork .card.bad { border-top-color: var(--red); }
 .fork h3 { display: flex; align-items: center; gap: 10px; }
-.meter { height: 8px; border-radius: 99px; background: var(--paper-2); overflow: hidden; margin: 4px 0 12px; }
-.meter i { display: block; height: 100%; border-radius: 99px; background: var(--green); transition: width .5s ease; }
-.bad .meter i { background: var(--red); }
-.meter-label { display: flex; justify-content: space-between; font-size: .82rem; color: var(--ink-2); }
 
 /* ---------- Risks ---------- */
 .risk-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
@@ -398,3 +394,12 @@ footer a { color: var(--ink-2); }
 .principle .ai h4 { color: var(--brass); }
 .principle p { font-size: .95rem; margin: 0; }
 @media (max-width: 860px) { .principle .cols { grid-template-columns: 1fr; } }
+
+/* Assumption definitions */
+.spec { margin: 14px 0; display: grid; gap: 8px; font-size: .9rem; }
+.spec > div { display: grid; grid-template-columns: 200px 1fr; gap: 14px; padding: 8px 0; border-top: 1px solid var(--rule); }
+.spec dt { font-weight: 600; color: var(--ink-2); }
+.spec dd { margin: 0; }
+.spec .base { background: var(--brass-soft); border-top: 0; border-radius: 8px; padding: 10px 12px; }
+.spec .base dt { color: var(--brass); }
+@media (max-width: 700px) { .spec > div { grid-template-columns: 1fr; gap: 2px; } }

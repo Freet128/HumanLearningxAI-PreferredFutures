@@ -471,7 +471,7 @@
     <div class="section-head reveal">
       <span class="eyebrow">09 · Testable assumptions</span>
       <h2>How we'll know if this vision is wrong</h2>
-      <p>Four assumptions underpin this future. Each has a precise test at <strong>3 years (2029)</strong> and <strong>5 years (2031)</strong>, and a result that would prove it false. The baseline is 2026.</p>
+      <p>Four assumptions underpin this future. Each has a precise test at <strong>3 years (2029)</strong> and <strong>5 years (2031)</strong>, and a result that would prove it false. Each also states its <strong>2026 starting value</strong> and defines its key terms, so the tests can be scored the same way every year.</p>
     </div>
 
     <details class="card assumption reveal" open>
@@ -482,6 +482,7 @@
           <div class="test"><div class="when">3-year test · 2029</div><p>At least <strong>one state high court or federal circuit court</strong> holds that AI prompts and outputs prepared by or at the direction of counsel are protected work product or privileged.</p></div>
           <div class="test"><div class="when">5-year test · 2031</div><p>At least <strong>10 states</strong> extend this protection by statute, court rule, or an amendment to their rules of evidence.</p></div>
         </div>
+        <dl class="spec"><div class="base"><dt>2026 starting value</dt><dd>Record the number of state high court and federal circuit holdings that protect counsel-directed AI prompts, and the number of states with a protecting statute or rule, when tracking begins. Both tests count only <em>new</em> holdings and states added after that date.</dd></div><div><dt>Counsel-directed AI prompts</dt><dd>Prompts and outputs entered by a lawyer, or by staff at a lawyer's direction, to give legal advice or prepare for litigation. Prompts a non-lawyer enters on their own, like the CEO's in <em>Krafton</em>, do not count.</dd></div><div><dt>Protection</dt><dd>A court holding, statute or rule that treats these records as privileged or as work product, not as ordinary business records.</dd></div></dl>
         <p class="small muted"><strong>How to measure:</strong> track appellate decisions in Westlaw or Lexis, plus state legislative and court-rule changes, each year from 2026.</p>
         <div class="falsify"><strong>Falsified if:</strong> by 2029 there is no appellate holding in favor, or courts routinely order production of counsel's AI prompts and outputs.</div>
       </div>
@@ -492,11 +493,12 @@
       <div class="body">
         <p>As in-house counsel use AI to do more work themselves, and to hand outside firms well-framed scenarios, the share of the legal budget spent on outside counsel will fall.</p>
         <div class="tests">
-          <div class="test"><div class="when">3-year test · 2029</div><p>Outside-counsel spend as a share of total legal budget is <strong>down at least 10%</strong> from the 2026 baseline.</p></div>
-          <div class="test"><div class="when">5-year test · 2031</div><p>Outside-counsel spend as a share of total legal budget is <strong>down at least 20%</strong> from the 2026 baseline.</p></div>
+          <div class="test"><div class="when">3-year test · 2029</div><p>Outside-counsel spend as a share of total legal budget is <strong>down at least 10%</strong> from the 2026 starting value. For example, a 50% share would need to fall to 45% or less.</p></div>
+          <div class="test"><div class="when">5-year test · 2031</div><p>Outside-counsel spend as a share of total legal budget is <strong>down at least 20%</strong> from the 2026 starting value. For example, a 50% share would need to fall to 40% or less.</p></div>
         </div>
+        <dl class="spec"><div class="base"><dt>2026 starting value</dt><dd>The outside-counsel share reported for small legal departments in the 2026 survey wave. If the published data has no small-department breakdown, the supplementary survey of commercial real estate firms sets the starting value in 2026 and is repeated with the same questions in 2029 and 2031.</dd></div><div><dt>Outside-counsel share</dt><dd>Fees paid to outside law firms divided by total legal spend (internal salaries, tools and outside fees). Declines are measured relative to the starting share, not in percentage points.</dd></div><div><dt>Small legal department</dt><dd>One to five in-house lawyers.</dd></div><div><dt>Attribution check</dt><dd>The decline must be larger in departments that use AI in legal work than in those that don't. Otherwise the drop may come from budget cuts, not AI.</dd></div></dl>
         <p class="small muted"><strong>How to measure:</strong> the ACC Chief Legal Officers Survey and legal spend benchmarks. Data on companies under 100 employees is sparse, so supplement it with a survey of small and mid-size commercial real estate firms.</p>
-        <div class="falsify"><strong>Falsified if:</strong> the outside-counsel share stays flat or rises even as in-house AI adoption rises.</div>
+        <div class="falsify"><strong>Falsified if:</strong> the outside-counsel share stays flat or rises even as in-house AI adoption rises, or it falls equally in departments with and without AI.</div>
       </div>
     </details>
 
@@ -508,6 +510,7 @@
           <div class="test"><div class="when">3-year test · 2029</div><p>At least <strong>40%</strong> of small in-house legal departments use contract analytics or contract-lifecycle-management AI.</p></div>
           <div class="test"><div class="when">5-year test · 2031</div><p>At least <strong>65%</strong> do, and vendor revenue in this segment keeps growing year over year.</p></div>
         </div>
+        <dl class="spec"><div class="base"><dt>2026 starting value</dt><dd>The adoption rate among small legal departments in the 2026 survey wave. If it is already at or above 40%, the 3-year test becomes "at least 15 points higher than 2026."</dd></div><div><dt>Small legal department</dt><dd>One to five in-house lawyers, the same definition as Assumption 2.</dd></div><div><dt>Contract analytics or contract-lifecycle-management AI</dt><dd>Tools that extract, compare or recommend clause language based on the department's <em>own</em> executed contracts, whether built in-house or bought from a third party. General chatbots alone do not count.</dd></div><div><dt>Use</dt><dd>Applied to live contracts at least monthly. Pilots and trials do not count.</dd></div></dl>
         <p class="small muted"><strong>How to measure:</strong> ACC and Thomson Reuters surveys of in-house legal technology, broken out by type of AI use, plus vendor sales growth.</p>
         <div class="falsify"><strong>Falsified if:</strong> adoption is below 25% in 2029, or flat between 2029 and 2031.</div>
       </div>
@@ -521,7 +524,7 @@
           <div class="part">
             <span class="tag">Part A · Legal precondition</span>
             <div class="test"><div class="when">2029</div><p>At least <strong>5 more states</strong>, beyond Utah and Arizona, allow AI-delivered legal services through a regulatory sandbox, alternative business structures, or changes to unauthorized-practice rules.</p></div>
-            <div class="test"><div class="when">2031</div><p>At least <strong>10 states</strong> do, or the ABA amends its Model Rules to allow it.</p></div>
+            <div class="test"><div class="when">2031</div><p>At least <strong>10 states in total</strong> do, or the ABA amends its Model Rules to allow it.</p></div>
           </div>
           <div class="part">
             <span class="tag green">Part B · Market offering</span>
@@ -534,7 +537,8 @@
           <div><strong>A ✗</strong><br>Falsified: the offering can't legally exist</div>
           <div><strong>A ✓ B ✗</strong><br>Falsified: the law allowed it but the market didn't follow</div>
         </div>
-        <p class="small muted" style="margin-top:14px"><strong>How to measure:</strong> state supreme court and bar rule changes, sandbox participant lists, and provider websites and pricing pages, audited each year.</p>
+        <dl class="spec" style="margin-top:14px"><div class="base"><dt>2026 starting value</dt><dd>Part A: 2 states, Utah (regulatory sandbox) and Arizona (alternative business structures). Part B: record the number of national providers advertising an AI-only tier with an AI + human lawyer upgrade when tracking begins.</dd></div><div><dt>AI-only tier</dt><dd>A legal service delivered by AI with no lawyer reviewing the individual matter.</dd></div><div><dt>National provider</dt><dd>A legal service provider operating in at least 10 states.</dd></div><div><dt>Top 10 online legal service providers</dt><dd>Ranked by U.S. web traffic in the year of measurement.</dd></div></dl>
+        <p class="small muted"><strong>How to measure:</strong> state supreme court and bar rule changes, sandbox participant lists, and provider websites and pricing pages, audited each year.</p>
       </div>
     </details>
   </div>
