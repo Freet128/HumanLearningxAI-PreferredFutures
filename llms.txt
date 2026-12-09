@@ -45,7 +45,7 @@ His learning, today (2026) vs. in 5 years (2031):
 Opportunities:
 - AI as a tutor for neighboring areas of law, which also shows when a matter needs an outside firm (motivation: relevance; prior knowledge).
 - AI as teacher and agent for current developments, turning new rulings into practice on his own contracts (mastery through application).
-- Non-LLM: Large Reasoning Model (LRM) use to find what executed contracts have in common and what is likely to be accepted by opposing legal counsel, keeping new provisions consistent with the company's protections (high task value; supportive environment).
+- Non-LLM: Large Reasoning Model (LRM) use to find what executed contracts have in common to focus learning around expanding those common protections (high task value; supportive environment).
 Risks (risks to his learning): learning the creative application of law is lost, because trusting AI output instead of learning the how or why reduces learning to generating opinions that are the same as every other lawyer's (good for consensus, bad for positioning); and discoverable prompts used against the company, as in Fortis Advisors LLC v. Krafton, Inc. (https://www.strategylaw.com/blog/2026/april/the-ceo-who-built-the-case-against-himself-with-/), so new learning questions could be discovered and construed as intent, which inhibits learning. Broader AI risks and trade-offs are listed in the Risks section.
 
 ## 5. The changing context of his learning
