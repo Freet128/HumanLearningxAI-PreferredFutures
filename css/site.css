@@ -504,3 +504,5 @@ footer a { color: var(--ink-2); }
 .byline-bar { background: var(--navy); color: var(--paper); font-size: .95rem; }
 .byline-bar .wrap { padding-top: 8px; padding-bottom: 8px; }
 @media (prefers-color-scheme: dark) { .byline-bar { background: #0b0f18; color: var(--ink); } }
+
+.hero-byline { font-size: 1.05rem; color: var(--ink); margin: 0 0 1.5em; }
