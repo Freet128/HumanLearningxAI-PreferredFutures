@@ -1,0 +1,138 @@
+# A Preferred Learning Future for In-House Counsel
+
+> Course assignment for DBA 8122 Human Learning x AI (Babson College, Fall 2026): "Design a Preferred Learning Future." This file is a plain-text version of the website's content, organized by assignment requirement. The full site is at https://wc-hlxai-preferredfutures.vercel.app/ and every item below links to the section where it is answered.
+
+Site pages:
+- [Home: all assignment requirements](https://wc-hlxai-preferredfutures.vercel.app/)
+- [Sources](https://wc-hlxai-preferredfutures.vercel.app/sources.html)
+- [Discussion board (feedback)](https://wc-hlxai-preferredfutures.vercel.app/discuss.html)
+
+## 1. Welcome video
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#welcome). A 2-minute narrated welcome video that introduces the main conclusions and the sections of the site. (Placeholder until the recording is added.)
+
+## 2. Persona: the learner and his chief needs
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-persona)
+
+Curtis Counsel is an exemplar persona: a licensed attorney with 5 years in practice, working as in-house Corporate Counsel for a commercial real estate company with fewer than 100 employees. He is the entire legal department, possibly with one junior lawyer. Legal is viewed as a cost center, so new spending must be justified by cost reduction or prevented costs. He values accuracy and caution over speed. His motto: "I'd rather be right than fast, but the business won't wait for me to be both."
+
+Chief needs and priorities:
+1. Move at business speed. The business needs fast execution, but legal work takes time and careful examination.
+2. Stay current. Keep up with case law and rulings in his area of law.
+3. Protect the business. Guard against lawsuits and against counterparties who fail to perform on contracts.
+
+Goals: protect business interests through contract terms (primary); make management aware of legal risks in contracts that can't be changed (secondary). Success means signed contracts with added protections where needed, such as early termination for nonperformance.
+Frustrations: protection can slow innovation and deals; service-level criteria are hard to define; opposing counsel pushes back.
+Unmet needs: the business context behind each agreement; a real meeting of the minds with the business on objectives and performance criteria.
+Behaviors: interviews the requester before drafting; decides from experience and past company pain points; fact-based; escalates to outside counsel when a matter exceeds his experience.
+
+His learning, today (2026) vs. in 5 years (2031):
+- How he learns: CLE, law-firm webinars, past contracts, informal chatbot trial and error -> continuous AI-tutored practice built from his own contracts, with CLE as a check.
+- What he learns: case law in his area -> case law plus the AI "frontier" (where AI is reliable and where it fails), neighboring areas of law, and quantitative risk.
+- Who teaches him: CLE providers, outside counsel, experience -> AI tutors and agents that he verifies; he also teaches a junior lawyer and the business.
+- How he stays current: annual CLE hours and newsletters -> a quarterly frontier log, plus AI alerts on rulings that affect live contracts.
+- His role: document reviewer and deal bottleneck -> strategic advisor; legal seen as enabling deals.
+
+## 3. Primary learning options before AI
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-preai)
+- Continuing Legal Education (CLE): keeps him current on case law and new legal threats.
+- Webinars from other law firms: awareness of areas outside his specialty.
+- His prior executed contracts: institutional memory and consistent core protections.
+
+## 4. Learning opportunities and risks with AI
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-ai)
+Opportunities:
+- AI as a tutor for neighboring areas of law, which also shows when a matter needs an outside firm (motivation: relevance; prior knowledge).
+- AI as teacher and agent for current developments, turning new rulings into practice on his own contracts (mastery through application).
+- AI that finds what his executed contracts have in common, keeping new provisions consistent with the company's protections (high task value; supportive environment).
+Risks: hallucinated or misapplied case law; discoverable prompts used against the company (as in Krafton); confidentiality leakage; automation bias; agent errors (wrong notice, missed deadline); speed creep (more work, not better work); deskilling; budget justification in a cost center.
+
+## 5. The changing context of his learning
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-context)
+Lawyers can only move as fast as the law changes, and in some areas litigation is what changes it. AI pulls in two directions. It can create legal disasters: in Fortis Advisors LLC v. Krafton, Inc. (Delaware Court of Chancery), a CEO's ChatGPT prompts were used against him to show bad faith. It also brings the speed the rest of the business now expects, because AI is accelerating the work of everyone who isn't a lawyer.
+
+## 6. What he urgently needs to learn now, and why
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-urgent)
+- How to use AI in legal work, competently and defensibly (ABA ethics rules treat this as part of competence).
+- How to track the "jagged frontier": how AI's strengths and weaknesses in legal work keep shifting, staying current on it the way he stays current on case law.
+- How to teach the organization the legal pitfalls of AI, such as discoverable prompts, without slowing progress.
+Why now: the business is already using AI. Every AI-drafted email, prompt and vendor agreement creates legal exposure today. The longer he waits, the more unreviewed AI use builds up.
+
+## 7. External, industry-focused factors that make learning urgent
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-industry)
+1. AI misquotes case law, and courts have sanctioned lawyers who filed fabricated citations (CaseRead; ABA Formal Opinion 512).
+2. AI makes lawyers work more, not less (Thomson Reuters Institute).
+3. The junior-lawyer pipeline is at risk when AI does entry-level work (Thomson Reuters Institute).
+4. Technology competence is an ethics duty: ABA Model Rule 1.1, Comment 8, and ABA Formal Opinion 512 on generative AI.
+5. AI is reshaping the legal market: Utah's regulatory sandbox and Arizona's alternative business structures allow non-traditional, including AI-delivered, legal services.
+6. Commercial real estate is moving faster: real estate technology for lease abstraction, deal analysis and building operations means contracts are expected in days, not weeks.
+
+## 8. AI beyond LLMs
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-beyond)
+Featured: Large Reasoning Models (LRM) give a lawyer who is the whole legal department a holistic view of the whole deal. They work step by step across the lease, loan and guaranty, SNDA/estoppel, vendor contracts, past deals, and case law to find cross-document conflicts, trace ripple effects of clause changes, connect terms to business objectives, and show a reasoning trace. What he must learn: audit the reasoning trace like a junior associate's memo and verify every citation against the primary source.
+Other capabilities (each with opportunities, risks, and what he must learn):
+- Machine learning (clause prediction): predicts which clause changes opposing parties will accept; risk of small, biased datasets.
+- Vision models (LVM): read scanned leases, site plans and inspection photos; risk of misreading old scans.
+- Quantitative models (LQM): put a dollar value on exposure (CAM reconciliations, damages, early-termination value); risk of precise-looking numbers on weak assumptions.
+- Action models and agents (LAM): route signatures, track obligations and renewals, send notices; risk of unreviewed actions and liability for agent errors.
+- Multimodal AI: turn negotiation calls into a record of what was agreed; risk of recording-consent laws and discoverable transcripts.
+- Robotics and drones: building inspection, security and cleaning robots; new liability, privacy and indemnity terms in vendor contracts.
+
+## 9. The preferred future, 3-5 years out
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-future)
+By 2031, Curtis learns AI the way he learns case law: continuously, critically, and on the record. He becomes a strategic advisor instead of a bottleneck, and he keeps a junior lawyer in the pipeline.
+- 2026 (today): ad hoc and anxious. He reviews every contract line by line; AI use is informal and unverified; employees use AI without telling legal.
+- 2029 (year 3): the frontier log. He keeps a quarterly log of where legal AI tools succeed and fail; uses an AI tutor before calling outside counsel; runs a structured apprenticeship (AI drafts, the junior critiques, Curtis reviews the critique); writes the company AI policy; reasoning models give a first-pass holistic review of each deal package.
+- 2031 (year 5): legal as accelerator. An AI agent turns new rulings into practice scenarios from his own contracts; clause-prediction models suggest protective, acceptable terms; agents track obligations with human checkpoints; outside-counsel savings fund AI tools and a junior counsel position.
+Trade-offs: speed vs. caution; hiring juniors vs. relying on AI; building in-house vs. buying third-party tools; enabling the business vs. protecting it.
+
+## 10. Lasting personal and professional stakes beyond 3-5 years
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-stakes)
+- Who becomes the next Curtis? Justifying entry-level lawyers when AI works faster, while juniors still need experience to replace retiring senior lawyers.
+- Being left behind: if he doesn't learn to work with AI, he falls behind lawyers who do and risks being let go.
+- Using AI without staying current: learning the tools but not tracking how their capabilities change leads to bad legal outcomes or slow completion times.
+
+## 11. What near-term learning unlocks, and what failing to learn costs
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-unlocks)
+Unlocks: a broader view of issues via an AI tutor; scenarios to hand outside counsel, saving time and fees; faster contract review, so he spends time fixing problems instead of just finding them.
+Failing to learn: he could be replaced if AI-assisted lawyers clearly beat human-only lawyers on speed and quality; the business works around legal; outside-counsel costs stay high and the cost-center label sticks.
+
+## 12. Testable assumptions (3-year = 2029, 5-year = 2031)
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-assumptions)
+1. The law will extend privilege or work-product protection to counsel-directed AI prompts.
+   - 2029: at least one state high court or federal circuit court holds such prompts and outputs protected. 2031: at least 10 states extend protection by statute, court rule, or evidence-rule amendment.
+   - Starting value: count of protecting holdings and states when tracking begins; only new ones count. "Counsel-directed" = entered by a lawyer or staff at a lawyer's direction for legal advice or litigation; prompts a non-lawyer enters alone (as in Krafton) do not count.
+   - Falsified if: no favorable appellate holding by 2029, or courts routinely order production of counsel's AI prompts.
+2. In-house AI use will reduce outside-counsel spend.
+   - 2029: outside-counsel share of total legal spend down at least 10% (relative; e.g., 50% to 45%). 2031: down at least 20% (e.g., 50% to 40%).
+   - Starting value: the 2026 survey wave for small legal departments (1-5 lawyers), or a supplementary 2026 survey of commercial real estate firms repeated in 2029 and 2031. Source: ACC Chief Legal Officers Survey.
+   - Attribution check: the decline must be larger in departments that use AI than in those that don't.
+   - Falsified if: the share stays flat or rises as AI adoption rises, or falls equally with and without AI.
+3. Small legal departments will use machine learning on their own contracts to draft consistently.
+   - 2029: at least 40% of small in-house legal departments use contract analytics or contract-lifecycle-management AI on their own contracts at least monthly. 2031: at least 65%, with vendor revenue still growing.
+   - Starting value: 2026 survey rate; if already at or above 40%, the 3-year test becomes "at least 15 points higher than 2026." Pilots and general chatbots alone do not count.
+   - Falsified if: adoption is below 25% in 2029, or flat between 2029 and 2031.
+4. AI-only legal services will be sold as a low-cost tier, with AI + human lawyer as the upsell (two-part test).
+   - Part A, legal precondition: 2029, at least 5 more states beyond Utah and Arizona allow AI-delivered legal services; 2031, at least 10 states in total, or an ABA Model Rules change. Starting value: 2 states.
+   - Part B, market offering: 2029, at least 3 national providers (operating in 10 or more states) advertise an AI-only tier with an AI + human upgrade; 2031, a majority of the top 10 online legal service providers (by U.S. web traffic) offer it.
+   - Logic: A and B both pass = holds. A fails = falsified (the offering can't legally exist). A passes but B fails = falsified (the law allowed it but the market didn't follow).
+
+## 13. Feedback on the vision
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#req-feedback). Readers post their name and comments on the [discussion board](https://wc-hlxai-preferredfutures.vercel.app/discuss.html), saying what is right, what is missing, and which assumption they would bet against.
+
+## Connection to course research
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#science). Five principles from How Learning Works (Lovett et al., 2023, 2nd ed.), applied to Curtis:
+- Prior knowledge (Ch. 2): his case-law expertise is the foundation; the bigger risk is inaccurate beliefs about AI, which the frontier log deliberately revises.
+- Motivation (Ch. 4): value, expectancy and a supportive environment, plus autonomy, competence, relatedness and andragogy. The cost-center environment is unsupportive, so learning must be framed as cost avoidance.
+- Mastery (Ch. 5): component skills (prompting, citation verification, auditing reasoning, data hygiene), integration in real deals, and knowing when to use AI, his own judgment, or outside counsel. Expert blind spot affects how he teaches juniors.
+- Practice and feedback (Ch. 6): goal-directed practice from his own contracts with timely feedback; AI feedback can be confidently wrong, so he needs feedback on the feedback.
+- Self-directed learning (Ch. 8): tracking the jagged frontier (Dell'Acqua et al., 2023, HBS Working Paper) is metacognition applied to AI tools.
+
+## Key sources
+- Lovett, M. C., et al. (2023). How Learning Works (2nd ed.). John Wiley & Sons.
+- Dell'Acqua, F., et al. (2023). Navigating the Jagged Technological Frontier. HBS Working Paper. https://www.hbs.edu/faculty/Pages/item.aspx?num=64700
+- Fortis Advisors LLC v. Krafton, Inc. (Del. Ch.), discussed by Strategy Law, LLP (Apr. 22, 2026) and Baker Botts L.L.P. (June 11, 2026).
+- ABA Formal Opinion 512 (2024) and ABA Model Rule 1.1, Comment 8.
+- Thomson Reuters Institute: "AI makes lawyers work more, not less"; "Train junior lawyers."
+- CaseRead: "AI misquoted case law."
+- Utah Office of Legal Services Innovation; Arizona Alternative Business Structures.
+Full list with links: https://wc-hlxai-preferredfutures.vercel.app/sources.html

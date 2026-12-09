@@ -12,8 +12,14 @@ at a small commercial real estate company.
 | `sources.html` | Linked sources and where each one is used |
 | `discuss.html` | Discussion board (name + comment) |
 | `css/site.css` | Shared styles (light and dark mode) |
-| `js/main.js` | Home-page interactions (capability explorer, timeline, stakes toggle) |
+| `js/main.js` | Home-page interactions: menu, tab highlighting, panel toggles (content itself is in the HTML) |
 | `js/board.js` | Discussion board. Storage sits behind `BoardStore`, which uses localStorage until a backend is connected |
+| `llms.txt` | Plain-text version of all content, organized by assignment requirement, for AI readers |
+| `robots.txt`, `sitemap.xml` | Crawler access and page list |
+| `images/` | Persona portrait |
+
+All content is in the HTML; JavaScript only switches panels, so the site reads fully without it.
+When changing CSS or JS, bump the `?v=` number on the asset links so browsers fetch the new file.
 
 Plain static HTML/CSS/JS, so there is no build step.
 
