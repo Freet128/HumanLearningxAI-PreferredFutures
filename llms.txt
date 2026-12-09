@@ -50,7 +50,7 @@ Risks (risks to his learning): learning the creative application of law is lost,
 
 ## 5. The changing context of his learning
 [Section](https://wc-hlxai-preferredfutures.vercel.app/#req-context)
-Lawyers can only move as fast as the law changes, and in some areas litigation is what changes it. AI pulls in two directions. It can create legal disasters: in Fortis Advisors LLC v. Krafton, Inc. (Delaware Court of Chancery), a CEO's ChatGPT prompts were used against him to show bad faith. It also brings the speed the rest of the business now expects, because AI is accelerating the work of everyone who isn't a lawyer.
+Lawyers can only move as fast as the law changes, and in some areas litigation is what changes it. AI pulls in two directions. It can create legal disasters: in Fortis Advisors LLC v. Krafton, Inc. (Delaware Court of Chancery; https://www.strategylaw.com/blog/2026/april/the-ceo-who-built-the-case-against-himself-with-/), a CEO's ChatGPT prompts were used against him to show bad faith. It also brings the speed the rest of the business now expects, because AI is accelerating the work of everyone who isn't a lawyer.
 
 ## 6. What he urgently needs to learn now, and why
 [Section](https://wc-hlxai-preferredfutures.vercel.app/#req-urgent)
@@ -102,7 +102,7 @@ Failing to learn: he could be replaced if AI-assisted lawyers clearly beat human
 [Section](https://wc-hlxai-preferredfutures.vercel.app/#req-assumptions)
 1. The law will extend privilege or work-product protection to counsel-directed AI prompts.
    - 2029: at least one state high court or federal circuit court holds such prompts and outputs protected. 2031: at least 10 states extend protection by statute, court rule, or evidence-rule amendment.
-   - Starting value: count of protecting holdings and states when tracking begins; only new ones count. "Counsel-directed" = entered by a lawyer or staff at a lawyer's direction for legal advice or litigation; prompts a non-lawyer enters alone (as in Krafton) do not count.
+   - Starting value: count of protecting holdings and states when tracking begins; only new ones count. "Counsel-directed" = entered by a lawyer or staff at a lawyer's direction for legal advice or litigation; prompts a non-lawyer enters alone (as in Fortis Advisors LLC v. Krafton, Inc., https://www.strategylaw.com/blog/2026/april/the-ceo-who-built-the-case-against-himself-with-/) do not count.
    - Falsified if: no favorable appellate holding by 2029, or courts routinely order production of counsel's AI prompts.
 2. In-house AI use will reduce outside-counsel spend.
    - 2029: outside-counsel share of total legal spend down at least 10% (relative; e.g., 50% to 45%). 2031: down at least 20% (e.g., 50% to 40%).
