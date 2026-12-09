@@ -1,5 +1,7 @@
 # A Preferred Learning Future for In-House Counsel
 
+William Chase - Human Learning x AI Project 4
+
 > Course assignment for DBA 8122 Human Learning x AI (Babson College, Fall 2026): "Design a Preferred Learning Future." This file is a plain-text version of the website's content, organized by assignment requirement. The full site is at https://wc-hlxai-preferredfutures.vercel.app/ and every item below links to the section where it is answered.
 
 Site pages:
