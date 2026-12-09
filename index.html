@@ -17,6 +17,7 @@
     <nav class="nav" id="nav">
       <a href="#persona">Persona</a>
       <a href="#learning">Learning</a>
+      <a href="#science">Learning Science</a>
       <a href="#context">Context</a>
       <a href="#capabilities">AI Capabilities</a>
       <a href="#future">Preferred Future</a>
@@ -68,12 +69,13 @@
     <div class="guide">
       <a href="#persona"><span class="n">01</span><strong>Meet Curtis</strong><span class="d">Who the learner is and what they need</span></a>
       <a href="#learning"><span class="n">02</span><strong>Learning, then &amp; now</strong><span class="d">How Curtis learned before AI, and how AI could change that</span></a>
-      <a href="#context"><span class="n">03</span><strong>Why now</strong><span class="d">What has changed and what Curtis must learn urgently</span></a>
-      <a href="#capabilities"><span class="n">04</span><strong>Beyond the chatbot</strong><span class="d">Reasoning, vision, quantitative and action models</span></a>
-      <a href="#future"><span class="n">05</span><strong>The preferred future</strong><span class="d">A day in the life, from 2026 to 2031</span></a>
-      <a href="#stakes"><span class="n">06</span><strong>The fork in the road</strong><span class="d">What learning unlocks, and what not learning costs</span></a>
-      <a href="#risks"><span class="n">07</span><strong>Risks &amp; trade-offs</strong><span class="d">What could go wrong</span></a>
-      <a href="#assumptions"><span class="n">08</span><strong>Testable assumptions</strong><span class="d">How we'll know if this vision is wrong</span></a>
+      <a href="#science"><span class="n">03</span><strong>The learning science</strong><span class="d">Five principles from the course text, applied to Curtis</span></a>
+      <a href="#context"><span class="n">04</span><strong>Why now</strong><span class="d">What has changed and what Curtis must learn urgently</span></a>
+      <a href="#capabilities"><span class="n">05</span><strong>Beyond the chatbot</strong><span class="d">Reasoning, vision, quantitative and action models</span></a>
+      <a href="#future"><span class="n">06</span><strong>The preferred future</strong><span class="d">A day in the life, from 2026 to 2031</span></a>
+      <a href="#stakes"><span class="n">07</span><strong>The fork in the road</strong><span class="d">What learning unlocks, and what not learning costs</span></a>
+      <a href="#risks"><span class="n">08</span><strong>Risks &amp; trade-offs</strong><span class="d">What could go wrong</span></a>
+      <a href="#assumptions"><span class="n">09</span><strong>Testable assumptions</strong><span class="d">How we'll know if this vision is wrong</span></a>
     </div>
   </div>
 </section>
@@ -179,6 +181,65 @@
         <div class="card"><span class="tag green">With AI</span><h4>AI that finds patterns across executed contracts</h4><p>Shows what past agreements have in common, so new or changed provisions stay consistent with the company's protections.</p><span class="tag navy">High task value</span><span class="tag navy">Supportive environment</span></div>
       </div>
     </div>
+    <p class="small muted reveal" style="margin-top:12px">The tags name learning principles from <a href="#science">the learning science section</a> below.</p>
+  </div>
+</section>
+
+<!-- ===================== LEARNING SCIENCE ===================== -->
+<section id="science">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">03 · The learning science</span>
+      <h2>Why this learning design should work</h2>
+      <p>The preferred future rests on five research-based principles from the course text, <a href="sources.html#how-learning-works"><em>How Learning Works</em></a> (Lovett et al., 2023). For each principle: what it says, how it applies to Curtis, and what AI changes.</p>
+    </div>
+
+    <div class="principles">
+      <article class="card principle reveal">
+        <header><span class="ch">Ch. 2</span><h3>Prior knowledge can help or hinder</h3></header>
+        <div class="cols">
+          <div><h4>The principle</h4><p>New learning builds on what learners already know. That only helps if the knowledge is sufficient, accurate, and applied in the right context.</p></div>
+          <div><h4>For Curtis</h4><p>Curtis's deep knowledge of contracts and case law is the foundation. An AI tutor <strong>activates it</strong> to bridge into neighboring areas of law, such as land use and finance, instead of starting from zero.</p></div>
+          <div class="ai"><h4>What AI changes</h4><p>The danger is <strong>inaccurate prior knowledge about AI itself</strong>, for example “it works like a legal database” or “if it cites a case, the case exists.” Beliefs like these are hard to correct, so the frontier log exists to revise them deliberately.</p></div>
+        </div>
+      </article>
+
+      <article class="card principle reveal">
+        <header><span class="ch">Ch. 4</span><h3>Motivation depends on value, expectancy and environment</h3></header>
+        <div class="cols">
+          <div><h4>The principle</h4><p>Learners are motivated when they value the goal, expect to succeed, and see the environment as supportive. Adults in particular need autonomy, competence, relatedness, and a say in planning their own learning (andragogy).</p></div>
+          <div><h4>For Curtis</h4><p><strong>Value:</strong> learning protects both the business and Curtis's job. <strong>Expectancy:</strong> early wins in contract review build confidence. <strong>Autonomy:</strong> Curtis designs their own frontier log. <strong>Relatedness:</strong> peer networks of in-house counsel.</p></div>
+          <div class="ai"><h4>What AI changes</h4><p>The <strong>cost-center environment is not supportive</strong>. Learning time has to be framed as cost avoidance, such as lower outside-counsel spend, or it gets cut. Fear of being replaced can raise the value of learning, but it can also erode confidence that Curtis will succeed.</p></div>
+        </div>
+      </article>
+
+      <article class="card principle reveal">
+        <header><span class="ch">Ch. 5</span><h3>Mastery takes component skills, integration and knowing when to apply them</h3></header>
+        <div class="cols">
+          <div><h4>The principle</h4><p>Mastery means learning the component skills, practicing them together until they become fluent, and knowing when to apply them. Experts often have an <strong>expert blind spot</strong>: they no longer notice the steps they take automatically, so they skip those steps when teaching.</p></div>
+          <div><h4>For Curtis</h4><p><strong>Components:</strong> prompting, verifying citations, auditing reasoning traces, data hygiene. <strong>Integration:</strong> using them together inside real deal work. <strong>When to apply:</strong> knowing whether a matter needs AI, Curtis's own judgment, or outside counsel.</p></div>
+          <div class="ai"><h4>What AI changes</h4><p>Curtis's expert blind spot is a risk when teaching juniors and business users. Their judgment has to be made explicit. And if AI does every component task, <strong>juniors never practice the components</strong>, which is the pipeline problem again.</p></div>
+        </div>
+      </article>
+
+      <article class="card principle reveal">
+        <header><span class="ch">Ch. 6</span><h3>Goal-directed practice plus targeted feedback</h3></header>
+        <div class="cols">
+          <div><h4>The principle</h4><p>Effective practice has a specific goal, the right level of challenge, and enough repetition. Effective feedback shows where the learner stands against the goal and what to do next, and it arrives when the learner can use it.</p></div>
+          <div><h4>For Curtis</h4><p>An AI agent turns new rulings into <strong>practice scenarios built from Curtis's own contracts</strong>, with clear criteria. Verifying the AI's flags gives timely feedback, and the quarterly frontier review shows progress over time.</p></div>
+          <div class="ai"><h4>What AI changes</h4><p>AI makes practice and feedback cheap and immediate. But <strong>AI feedback can be confidently wrong</strong>, so Curtis also needs feedback on the feedback, from citation checks, peers, or outside counsel.</p></div>
+        </div>
+      </article>
+
+      <article class="card principle reveal">
+        <header><span class="ch">Ch. 8</span><h3>Self-directed learners use metacognition</h3></header>
+        <div class="cols">
+          <div><h4>The principle</h4><p>Self-directed learners assess the task, evaluate their own strengths and weaknesses, plan, monitor their performance, and reflect. These skills do not develop on their own. They have to be built deliberately.</p></div>
+          <div><h4>For Curtis</h4><p>Tracking the <strong><a href="sources.html#jagged-frontier">“jagged frontier”</a></strong> of AI is metacognition applied to the tools. Curtis assesses where AI is strong or weak on a task, plans how to use it, monitors the results, and reflects each quarter. This is what “learning AI like case law” means in practice.</p></div>
+          <div class="ai"><h4>What AI changes</h4><p>The frontier keeps moving, so this cycle can never stop. Fluent AI output can also create <strong>false confidence</strong>: the feeling of understanding without the understanding itself.</p></div>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -186,7 +247,7 @@
 <section id="context">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow">03 · Why now</span>
+      <span class="eyebrow">04 · Why now</span>
       <h2>The changing context of Curtis's learning</h2>
     </div>
 
@@ -199,7 +260,7 @@
         <span class="eyebrow">What Curtis urgently needs to learn</span>
         <ul>
           <li><strong>How to use AI</strong> in legal work, competently and defensibly.</li>
-          <li><strong>How to track the “jagged frontier”:</strong> how AI's strengths and weaknesses in legal work keep shifting. Curtis needs to treat this like case law, as something to stay current on.</li>
+          <li><strong>How to track the <a href="sources.html#jagged-frontier">“jagged frontier”</a>:</strong> how AI's strengths and weaknesses in legal work keep shifting. Curtis needs to treat this like case law, as something to stay current on.</li>
           <li><strong>How to teach the organization</strong> the legal pitfalls of AI without slowing progress, for example that prompts can be discovered in litigation.</li>
         </ul>
       </div>
@@ -267,7 +328,7 @@
 <section id="capabilities" class="alt">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow">04 · Beyond the chatbot</span>
+      <span class="eyebrow">05 · Beyond the chatbot</span>
       <h2>The AI capabilities that will shape Curtis's work</h2>
       <p>Large language models are only the start. Curtis's future depends on a wider set of AI capabilities, and the most important one for a solo in-house lawyer is the <strong>reasoning model</strong>.</p>
     </div>
@@ -332,7 +393,7 @@
 <section id="future">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow">05 · The preferred future</span>
+      <span class="eyebrow">06 · The preferred future</span>
       <h2>Curtis in 2026, 2029 and 2031</h2>
       <p>Drag the timeline to see how Curtis's learning, and their role, change if the preferred future happens.</p>
     </div>
@@ -352,7 +413,7 @@
 <section id="stakes" class="alt">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow">06 · The fork in the road</span>
+      <span class="eyebrow">07 · The fork in the road</span>
       <h2>What learning unlocks, and what not learning costs</h2>
       <p>These stakes last well beyond the five-year window. Switch between the two paths.</p>
     </div>
@@ -378,7 +439,7 @@
 <section id="risks">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow">07 · Risks &amp; trade-offs</span>
+      <span class="eyebrow">08 · Risks &amp; trade-offs</span>
       <h2>What could go wrong on the way</h2>
       <p>The preferred future is not guaranteed. These are the risks Curtis has to manage while learning.</p>
     </div>
@@ -408,7 +469,7 @@
 <section id="assumptions" class="alt">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow">08 · Testable assumptions</span>
+      <span class="eyebrow">09 · Testable assumptions</span>
       <h2>How we'll know if this vision is wrong</h2>
       <p>Four assumptions underpin this future. Each has a precise test at <strong>3 years (2029)</strong> and <strong>5 years (2031)</strong>, and a result that would prove it false. The baseline is 2026.</p>
     </div>
