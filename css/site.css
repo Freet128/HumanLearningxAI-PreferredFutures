@@ -560,3 +560,6 @@ table.glance td:nth-child(3), table.glance td:nth-child(4) { min-width: 220px; }
 @media (max-width: 700px) { .rank-grid { grid-template-columns: 1fr; } }
 .rank-one { margin: 4px 0 16px; max-width: 46em; }
 .rank-one h5 { font-family: var(--sans); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 .6em; }
+
+.rank-one .logic { display: block; font-size: .88rem; color: var(--ink-2); margin: 4px 0 8px; }
+.rank-one ol.ranked li { margin-bottom: 10px; }
