@@ -107,11 +107,8 @@ const BoardStore = {
     });
     const list = [...threads.values()]
       .filter((t) => match(t.root) || t.replies.some(match))
-      .sort((a, b) => {
-        const la = [a.root, ...a.replies].reduce((m, p) => (p.createdAt > m ? p.createdAt : m), '');
-        const lb = [b.root, ...b.replies].reduce((m, p) => (p.createdAt > m ? p.createdAt : m), '');
-        return lb.localeCompare(la);
-      });
+      // Oldest thread first, by when its first post was made; replies stay under it, oldest first.
+      .sort((a, b) => a.root.createdAt.localeCompare(b.root.createdAt));
 
     const shown = list.reduce((n, t) => n + 1 + t.replies.length, 0);
     countEl.textContent = shown;
