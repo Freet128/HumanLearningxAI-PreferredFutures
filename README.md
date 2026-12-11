@@ -37,5 +37,5 @@ no build command, output directory `.` (root). Every push to `main` redeploys.
 
 ## To do
 
-- Add the welcome video embed (placeholder in `index.html`, `#welcome-video`).
+- Welcome video: `media/welcome.mp4` (compressed from the 265 MB original with ffmpeg: H.264 CRF 24, AAC 128k, faststart) and poster `media/welcome-poster.jpg`.
 - Connect the discussion board to a shared backend (replace `BoardStore.list` / `BoardStore.add`).

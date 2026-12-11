@@ -11,7 +11,7 @@ Site pages:
 - [Synthetic respondents (five AI-generated personas and their objections)](https://wc-hlxai-preferredfutures.vercel.app/synthetic.html)
 
 ## 1. Welcome video
-[Section](https://wc-hlxai-preferredfutures.vercel.app/#welcome). A 2-minute narrated welcome video that introduces the main conclusions and the sections of the site. (Placeholder until the recording is added.)
+[Section](https://wc-hlxai-preferredfutures.vercel.app/#welcome). A 2-minute (1:50) welcome video in which I (William) introduce the main conclusions and the sections of the site. Video file: https://wc-hlxai-preferredfutures.vercel.app/media/welcome.mp4
 
 ## 2. Persona: the learner and his chief needs
 [Section](https://wc-hlxai-preferredfutures.vercel.app/#req-persona)

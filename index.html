@@ -204,15 +204,11 @@
     </div>
     <div>
       <span class="req-label">Assignment item 1 · Welcome video</span>
-      <!-- Replace the placeholder below with your video embed, e.g.:
-           <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Welcome video" allowfullscreen></iframe>
-           or <video src="media/welcome.mp4" controls poster="media/poster.jpg"></video> -->
       <div class="video-frame" id="welcome-video">
-        <div>
-          <div class="play" aria-hidden="true"></div>
-          <strong>Welcome video · 2 min</strong><br>
-          <span class="small" style="opacity:.8">Narrated tour of the main conclusions and the sections of this site</span>
-        </div>
+        <video controls preload="metadata" playsinline poster="media/welcome-poster.jpg" aria-label="Welcome video: a narrated tour of Curtis's preferred learning future (1 min 50 s)">
+          <source src="media/welcome.mp4" type="video/mp4">
+          <a href="media/welcome.mp4">Download the welcome video (MP4)</a>
+        </video>
       </div>
       <p class="video-caption">Start here: the video introduces Curtis, the future I'm arguing for, and how to give feedback.</p>
     </div>
