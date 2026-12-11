@@ -10,7 +10,8 @@ at a small commercial real estate company.
 |---|---|
 | `index.html` | Main page: persona, learning, context, AI capabilities, preferred future, stakes, risks, assumptions |
 | `sources.html` | Linked sources and where each one is used |
-| `discuss.html` | Discussion board (name + comment) |
+| `discuss.html` | Discussion board (name + comment, replies). The synthetic respondents' posts are hard-coded in the page between `SEED:START` / `SEED:END` |
+| `synthetic.html` | Five synthetic respondent profiles, method, and at-a-glance table |
 | `css/site.css` | Shared styles (light and dark mode) |
 | `js/main.js` | Home-page interactions: menu, tab highlighting, panel toggles (content itself is in the HTML) |
 | `js/board.js` | Discussion board. Storage sits behind `BoardStore`, which uses localStorage until a backend is connected |

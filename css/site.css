@@ -511,3 +511,42 @@ footer a { color: var(--ink-2); }
 footer .ai-disclosure { display: block; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding-top: 20px; padding-bottom: 20px; margin-bottom: 24px; }
 footer .ai-disclosure p { margin: 0; color: var(--ink-2); font-size: .92rem; line-height: 1.6; max-width: 60em; }
 footer .ai-disclosure strong { color: var(--ink); }
+
+/* ---------- Synthetic respondents ---------- */
+.tag.synth { background: var(--brass-soft); color: var(--brass); border: 1px dashed var(--brass); }
+.synth-banner { margin-top: 20px; border: 2px dashed var(--brass); background: var(--brass-soft); color: var(--ink); border-radius: var(--radius); padding: 14px 18px; max-width: 52em; font-size: .98rem; }
+.synth-banner .tag { margin: 0 2px; }
+.method { max-width: 52em; padding-left: 1.3em; }
+.method li { margin-bottom: .8em; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); }
+table.glance { width: 100%; border-collapse: collapse; font-size: .93rem; min-width: 820px; }
+table.glance th, table.glance td { text-align: left; vertical-align: top; padding: 12px 14px; border-top: 1px solid var(--rule); }
+table.glance thead th { border-top: 0; font-family: var(--sans); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+table.glance tbody th a { font-weight: 700; display: block; }
+table.glance tbody th .small { display: block; font-weight: 400; }
+.synth-persona { margin-top: 48px; scroll-margin-top: 90px; }
+.avatar { width: 110px; height: 110px; border-radius: 50%; margin: 0 auto 14px; display: grid; place-items: center;
+  background: var(--brass); color: var(--paper); font: 700 2.4rem var(--serif); border: 3px dashed var(--brass-soft); }
+.synth-persona .persona-id .tag { margin-bottom: 8px; }
+.synth-persona .persona-body h4 + p { margin-bottom: 1em; }
+.reaction .stance { font-family: var(--serif); font-size: 1.1rem; }
+.post-links { list-style: none; padding: 0 !important; margin: 0 0 14px !important; }
+.post-links li { padding: 6px 0; border-top: 1px solid var(--rule); margin: 0 !important; }
+
+/* Discussion board: synthetic posts, threads, replies */
+.post.synthetic { border-left: 4px solid var(--brass); }
+.post.synthetic .who { background: var(--brass); }
+.post .post-body p + p { margin-top: .6em; }
+.post .post-headline strong { font-family: var(--serif); font-size: 1.05rem; }
+.post .change { font-size: .92rem; color: var(--ink-2); }
+.post .reply-to { font-size: .85rem; color: var(--ink-3); margin: 0 0 6px; }
+.thread { display: grid; gap: 10px; }
+.replies { display: grid; gap: 10px; margin-left: 58px; padding-left: 14px; border-left: 2px solid var(--rule); }
+@media (max-width: 600px) { .replies { margin-left: 12px; } }
+.reply-btn, .reply-cancel { background: none; border: 0; padding: 8px 0 0; font: inherit; font-size: .88rem; font-weight: 600; color: var(--navy-2); cursor: pointer; }
+.reply-cancel { padding: 0 0 0 8px; }
+.reply-btn:hover, .reply-cancel:hover { text-decoration: underline; }
+.reply-btn:focus-visible, .reply-cancel:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; border-radius: 4px; }
+.reply-box { margin: 0; font-size: .9rem; background: var(--paper-2); border-radius: 8px; padding: 8px 12px; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.filters select { width: auto; font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--rule); background: var(--card); color: var(--ink); }
