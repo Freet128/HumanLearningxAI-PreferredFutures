@@ -102,7 +102,7 @@ Trade-offs: speed vs. caution; hiring juniors vs. relying on AI; building in-hou
 
 ## 10. Lasting personal and professional stakes beyond 3-5 years
 [Section](https://wc-hlxai-preferredfutures.vercel.app/#req-stakes)
-Question: What is Curtis's lasting personal and professional stakes of his individual learning/non-learning beyond the 3-5 year time frame?
+Question: What are Curtis's lasting personal and professional stakes of his individual learning/non-learning beyond the 3-5 year time frame?
 - Who becomes the next Curtis? Justifying entry-level lawyers when AI works faster, while juniors still need experience to replace retiring senior lawyers. Learning: AI integration enabled hiring junior lawyers instead of using AI to replace junior lawyers.
 - Being left behind: if he doesn't learn to work with AI, he falls behind lawyers who do and risks being let go. Learning: Non-learning of law-AI merging means loss of relevancy.
 - Using AI without staying current: learning the tools but not tracking how their capabilities change leads to bad legal outcomes or slow completion times. Learning: Non-learning about law-AI interactions leads to inappropriate AI use and bad outcomes.
