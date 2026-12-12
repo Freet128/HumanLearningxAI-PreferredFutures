@@ -567,3 +567,27 @@ table.glance td:nth-child(3), table.glance td:nth-child(4) { min-width: 220px; }
 
 .rank-one .logic { display: block; font-size: .88rem; color: var(--ink-2); margin: 4px 0 8px; }
 .rank-one ol.ranked li { margin-bottom: 10px; }
+
+/* ---------- Diagrams (inline SVG; colors follow the theme, incl. dark mode) ---------- */
+.diagram { margin: 28px 0 0; padding: 20px 22px 14px; background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); box-shadow: var(--shadow); }
+.diagram .dg-scroll { overflow-x: auto; }
+.diagram svg { display: block; width: 100%; min-width: 640px; height: auto; font-family: var(--sans); }
+.diagram figcaption { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--rule); font-size: .86rem; color: var(--ink-2); }
+.diagram figcaption .cite { display: block; margin-top: 6px; }
+.dg-ink { fill: var(--ink); }
+.dg-ink2 { fill: var(--ink-2); }
+.dg-navy { fill: var(--navy); }
+.dg-brass { fill: var(--brass); }
+.dg-green { fill: var(--green); }
+.dg-red { fill: var(--red); }
+.dg-white { fill: var(--card); }
+.dg-panel { fill: var(--paper); stroke: var(--rule); stroke-width: 1.5; }
+.dg-human { fill: var(--card); stroke: var(--navy); stroke-width: 2; }
+.dg-ai { fill: var(--brass-soft); stroke: var(--brass); stroke-width: 2; }
+.dg-know { fill: var(--green-soft); stroke: var(--green); stroke-width: 2; }
+.dg-line { fill: none; stroke: var(--ink-3); stroke-width: 1.6; }
+.dg-rule { fill: none; stroke: var(--rule); stroke-width: 1; }
+.dg-ghost { fill: none; stroke: var(--ink-3); stroke-width: 1.2; stroke-dasharray: 5 4; }
+.dg-head { fill: var(--ink-3); }
+.dg-bad { fill: var(--red-soft); stroke: var(--red); stroke-width: 2; }
+@media (max-width: 700px) { .diagram { padding: 14px 12px 10px; } }
