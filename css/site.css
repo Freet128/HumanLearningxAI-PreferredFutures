@@ -301,7 +301,13 @@ section.alt { background: var(--paper-2); }
   list-style: none; cursor: pointer; padding: 22px 24px; display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center;
 }
 .assumption summary::-webkit-details-marker { display: none; }
-.assumption .num { font-family: var(--serif); font-size: 2rem; color: var(--brass); line-height: 1; }
+.assumption .num { font-family: var(--serif); font-size: 1.4rem; color: var(--brass); line-height: 1.1; white-space: nowrap; }
+@media (max-width: 600px) {
+  .assumption summary { grid-template-columns: 1fr auto; row-gap: 6px; }
+  .assumption .num { grid-column: 1; grid-row: 1; }
+  .assumption summary h3 { grid-column: 1; grid-row: 2; }
+  .assumption summary .chev { grid-column: 2; grid-row: 1 / span 2; }
+}
 .assumption summary h3 { margin: 0; font-size: 1.12rem; }
 .assumption summary .chev { transition: transform .2s; color: var(--ink-3); font-size: 1.2rem; }
 .assumption[open] summary .chev { transform: rotate(180deg); }
