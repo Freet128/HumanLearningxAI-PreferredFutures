@@ -133,6 +133,7 @@ Diagram, three paths from 2026 (made for this site, summarizing items 10 and 11)
    - Starting value: 2026 survey rate; if already at or above 40%, the 3-year test becomes "at least 15 points higher than 2026." Pilots and general chatbots alone do not count.
    - Falsified if: adoption is below 25% in 2029, or flat between 2029 and 2031.
 4. AI-only legal services will be sold as a low-cost tier, with AI + human lawyer as the upsell (two-part test).
+   - Authorized and legal AI lawyer agents for smaller legal issues, paralegal work and case intake will be protected by the law like a human lawyer would be enabling a self-service lawyer, a logical extension of sites that provide legally vetted templates today.
    - Part A, legal precondition: 2029, at least 5 more states beyond Utah and Arizona allow AI-delivered legal services; 2031, at least 10 states in total, or an ABA Model Rules change. Starting value: 2 states.
    - Part B, market offering: 2029, at least 3 national providers (operating in 10 or more states) advertise an AI-only tier with an AI + human upgrade; 2031, a majority of the top 10 online legal service providers (by U.S. web traffic) offer it.
    - Logic: A and B both pass = holds. A fails = falsified (the offering can't legally exist). A passes but B fails = falsified (the law allowed it but the market didn't follow).
